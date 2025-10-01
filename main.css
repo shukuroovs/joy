@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {
+    background-color: #2B3844;
+    padding: 23px 0 24px 0;
+}
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h3 {
+        font-family: sans-serif;
+        font-weight: 800;
+        font-size: 24px;
+        line-height: 100%;
+        color: #ffff;
+
+    }
+
+    p {
+        font-family: sans-serif;
+        font-weight: 400px;
+        font-size: 16px;
+        line-height: 100%;
+        color: #ffff;
+
+    }
+}
+
+section {
+    padding: 48px 0 131px 0;
+    background-color: #202C36;
+}
+
+.section-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 48px;
+    @media (max-width: 768px) {
+        align-items: center;
+    }
+}
+
+.section-inp-flex {
+    position: relative;
+    input {
+        width: 100%;
+        padding: 18px 74px;
+        background-color: #2B3844;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+        color: #fff;
+        font-size: 14px;
+        &::placeholder {
+            color: #fff;
+        }
+    }
+
+    img {
+        position: absolute;
+        left: 32px;
+        top: 19px;
+    }
+}
+
+.section-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 161px 74px;
+
+   @media (max-width: 1308px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 968px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 425px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.section-card {
+    width: 264px;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #2B3844;
+    p {
+        color: #fff;
+        font-size: 18px;
+        margin: 20px 0 44px 0;
+    }
+    img {
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+
+ @media (max-width: 1308px) {
+       .section-cards {
+         grid-template-columns: repeat(3, 1fr);
+       }
+    }
+
+    @media (max-width: 968px) {
+        .section-cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 602px) {
+        .section-cards {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+/* @media (max-width: 768px) {
+    .section-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} */
